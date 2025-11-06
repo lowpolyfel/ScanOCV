@@ -1,0 +1,93 @@
+*.MOV
+*.MP4
+*.mov
+*.mp4
+
+.venv/
+venv/
+env/
+ENV/
+
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+env/
+venv/
+ENV/
+env.bak/
+
+# Distribution / packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+coverage.xml
+*.cover
+*.py,cover
+.cache
+nosetests.xml
+coverage_html/
+*.mo
+*.pot
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# Pycharm
+.idea/
+*.iml
+
+# VSCode
+.vscode/
+
+# Logs and temp files
+*.log
+*.tmp
+nohup.out
+
+# Image / dataset outputs
+runs/
+data/
+datasets/
+output/
+outputs/
+results/
+captures/
+frames/
+
+# System files
+.DS_Store
+Thumbs.db
+
